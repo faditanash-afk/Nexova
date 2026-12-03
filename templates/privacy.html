@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="alternate" hreflang="ar" href="ar/privacy.html">
+<link rel="alternate" hreflang="x-default" href="privacy.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ en.company }} — home"><img src="{{ asset.logo }}" alt="{{ en.legal }}" width="200" height="53"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#industries">Industries</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="ar/privacy.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Book a call</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" data-open="Open menu" data-close="Close menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#industries">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a class="lang-switch" href="ar/privacy.html" lang="ar" hreflang="ar">العربية</a>
+</nav>
+
+<main id="main">
+<section class="page-hero" style="padding:90px 0 70px">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--cyan)">Privacy notice</span>
+    <h1 class="h-md">How we handle your information.</h1>
+  </div>
+</section>
+<section class="sec sec-white" style="padding-top:64px">
+  <div class="wrap legal">
+    <p>This notice explains how {{ en.legal }} ("{{ en.short }}", "we") handles personal information collected through this website, in line with Bahrain's Personal Data Protection Law (Law No. 30 of 2018).</p>
+    <nav class="privacy-nav" aria-label="Privacy sections"><a href="#collection">What we collect</a><a href="#use">Why we use it</a><a href="#sharing">Who we share it with</a><a href="#retention">How long we keep it</a><a href="#rights">Your rights</a><a href="#cookies">Cookies</a></nav><h2 id="collection">What we collect</h2>
+    <p>Only what you send us through the contact form or by email: your name, company, email address, phone number, company size, the services you are interested in and your message.</p>
+    <h2 id="use">Why we use it</h2>
+    <p>To reply to your request, arrange a consultation and, if you become a client, to deliver our services. We do not sell your information or use it for unrelated marketing.</p>
+    <h2 id="sharing">Who we share it with</h2>
+    <p>Only the service providers that help us run this website and our email (for example, our form and email providers), and only as needed to answer you.</p>
+    <h2 id="retention">How long we keep it</h2>
+    <p>Enquiries that do not lead to a project are deleted within 12 months. Client records are kept for as long as required by our contracts and Bahraini law.</p>
+    <h2 id="rights">Your rights</h2>
+    <p>You can ask to see, correct or delete the information we hold about you at any time by contacting us through the form on our <a href="contact.html">contact page</a>.</p>
+    <h2 id="cookies">Cookies</h2>
+    <p>This website does not use advertising or tracking cookies.</p>
+    <p class="note" style="color:var(--muted-2)">Last updated: November 2026</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ en.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">Kingdom of Bahrain</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html#d365">Dynamics 365 &amp; Power Platform</a></li><li><a href="services.html#apps">Custom apps</a></li><li><a href="services.html#ai">AI</a></li><li><a href="services.html#by-industry">By industry</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="index.html#industries">Industries</a></li><li><a href="index.html#demo">Try the demo</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li>Kingdom of Bahrain</li><li><a href="contact.html">Book a consultation ›</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">Commercial registration (CR) <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> All rights reserved.</span><span><a href="privacy.html">Privacy notice</a></span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

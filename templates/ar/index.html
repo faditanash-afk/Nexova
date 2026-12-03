@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="alternate" hreflang="ar" href="index.html">
+<link rel="alternate" hreflang="x-default" href="../index.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="../css/styles.css?v=rtl-scroll-2">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ ar.company }} — الصفحة الرئيسية"><img src="{{ asset.logo }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="index.html#industries">القطاعات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="../index.html" lang="en" hreflang="en">English</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">احجز مكالمة</a>
+      <button class="menu-btn" type="button" aria-label="فتح القائمة" data-open="فتح القائمة" data-close="إغلاق القائمة" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="قائمة الجوال" hidden>
+  <a href="index.html">الرئيسية</a>
+  <a href="services.html">الخدمات</a>
+  <a href="index.html#industries">القطاعات</a>
+  <a href="about.html">من نحن</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a class="lang-switch" href="../index.html" lang="en" hreflang="en">English</a>
+</nav>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero"><div class="wrap hero-layout"><div class="hero-copy">
+      <h1>أنظمة رقمية تربط المكتب <span>بالميدان.</span></h1>
+      <p class="lead">نربط الطلبات وأوامر العمل والفواتير في نظام يخدم فرق التجارة والمقاولات والخدمات في البحرين والخليج، باستخدام Dynamics 365 وتطبيقات مخصّصة.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="contact.html">احجز استشارة</a><a class="link-more" href="#demo">جرّب عرضاً تفاعلياً <span class="flip">›</span></a></div>
+    </div><figure class="field-visual"><div class="field-photo" role="img" aria-label="فريق صيانة ميدانية بجوار حفّارة ومركبة خدمة"></div><figcaption><span>REBUILD</span><a href="#demo">من الزيارة الميدانية إلى تقرير الخدمة <span class="flip">›</span></a></figcaption></figure></div></section>
+
+<!-- INDUSTRY SELECTOR -->
+<section class="sec sec-navy" id="industries" style="padding-top:88px">
+  <div class="wrap">
+    <span class="kicker">اختر قطاعك</span>
+    <h2 class="h-lg">شاهد ما ستبنيه<br>{{ ar.short }} لشركتك.</h2>
+    <div class="story-tabs" role="tablist" aria-label="القطاعات">
+      <button type="button" role="tab" id="it-1" aria-controls="ip-1" aria-selected="true">التجارة</button>
+      <button type="button" role="tab" id="it-2" aria-controls="ip-2" aria-selected="false" tabindex="-1">المباني</button>
+      <button type="button" role="tab" id="it-3" aria-controls="ip-3" aria-selected="false" tabindex="-1">الطرق</button>
+      <button type="button" role="tab" id="it-4" aria-controls="ip-4" aria-selected="false" tabindex="-1">الخرسانة الجاهزة ومواد البناء</button>
+      <button type="button" role="tab" id="it-5" aria-controls="ip-5" aria-selected="false" tabindex="-1">المعدات</button>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-1" aria-labelledby="it-1">
+      <div>
+        <span class="meta">مثال توضيحي · التجارة والتوزيع</span>
+        <h3>المخزون والطلبات والأرباح — لحظة بلحظة.</h3>
+        <p>المبيعات والمشتريات وجميع المستودعات في نظام واحد. يرى المدراء هامش الربح لكل عميل ومنتج كل صباح، ويقترح الذكاء الاصطناعي ما يجب إعادة طلبه قبل نفاده.</p>
+        <ol class="flow"><li>استلام الطلب</li><li>حجز المخزون</li><li>التسليم</li><li>الفوترة وتسجيل الربح</li></ol>
+        <span class="pillar-tag">Dynamics 365 · Power BI · ذكاء اصطناعي</span>
+      </div>
+      <div class="mini-rows"><div><span>المستودعات</span><span>3</span></div><div><span>طلبات اليوم</span><span>126</span></div><div><span>أصناف تحت حد إعادة الطلب</span><span>18</span></div><div><span>إجمالي هامش الربح هذا الشهر</span><span class="ltr">23.4%</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-2" aria-labelledby="it-2" hidden>
+      <div>
+        <span class="meta">مثال توضيحي · المقاولات الإنشائية</span>
+        <h3>كل مشروع ضمن الميزانية — وموثّق بالكامل.</h3>
+        <p>الميزانيات وأوامر التغيير وفواتير مقاولي الباطن والتقارير اليومية للموقع في مكان واحد. تُقاس الأعمال المنجزة في الموقع، وتُعتمد عبر Teams، وتتحول إلى فاتورة في اليوم نفسه.</p>
+        <ol class="flow"><li>قياس الأعمال في الموقع</li><li>اعتماد المشرف</li><li>تحديث المستخلص</li><li>الفاتورة جاهزة</li></ol>
+        <a class="try" href="#demo" style="color:var(--blue-text)">جرّبه في العرض التفاعلي أدناه <span class="flip">›</span></a>
+      </div>
+      <div class="mini-rows"><div><span>المشروع</span><span>برج سكني</span></div><div><span>الميزانية / الفعلي حتى الآن</span><span class="ltr">BHD 1.84M / 1.62M</span></div><div><span>أوامر تغيير قيد الاعتماد</span><span>2 من 7</span></div><div><span>تقارير الموقع اليوم</span><span>4</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-3" aria-labelledby="it-3" hidden>
+      <div>
+        <span class="meta">مثال توضيحي · الطرق والبنية التحتية</span>
+        <h3>الفرق والمواد والمعدات في كل كيلومتر.</h3>
+        <p>تابع التقدم لكل مقطع، والمواد المورّدة، والمعدات في الموقع، وتكلفة الكيلومتر — ليظهر أي تجاوز هذا الأسبوع، لا في نهاية المشروع.</p>
+        <ol class="flow"><li>تسجيل التقدم اليومي</li><li>مطابقة المواد</li><li>تحديث تكلفة الكيلومتر</li><li>تنبيه مبكر بالتجاوز</li></ol>
+        <span class="pillar-tag">تطبيق مخصص · Power BI · ذكاء اصطناعي</span>
+      </div>
+      <div class="mini-rows"><div><span>المقطع</span><span>كم 12 – 18</span></div><div><span>أسفلت منفّذ هذا الأسبوع</span><span>3.2 كم</span></div><div><span>مواد مورّدة</span><span>1,850 طن</span></div><div><span>تكلفة الكيلومتر مقابل الميزانية</span><span class="ltr">+4%</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-4" aria-labelledby="it-4" hidden>
+      <div>
+        <span class="meta">مثال توضيحي · الخرسانة الجاهزة ومواد البناء</span>
+        <h3>من الطلب إلى الفاتورة — بلا ملاحقة للأوراق.</h3>
+        <p>كل صبّة تُتابع من الطلب حتى توقيع إيصال التسليم. تنتقل الكميات الموقّعة مباشرة إلى الفوترة، فلا تبقى كمية مسلّمة بلا فاتورة.</p>
+        <ol class="flow"><li>استلام الطلب</li><li>إرسال الشاحنة</li><li>توقيع إيصال التسليم</li><li>الكمية جاهزة للفوترة</li></ol>
+        <span class="pillar-tag">تطبيق مخصص · Dynamics 365 · Power Automate</span>
+      </div>
+      <div class="mini-rows"><div><span>الطلب</span><span class="ltr">60 m³ · C40</span></div><div><span>شاحنات مُرسلة</span><span>6 من 8</span></div><div><span>إيصالات موقّعة</span><span class="ltr">45 m³</span></div><div><span>جاهز للفوترة</span><span class="ltr">BHD 1,575.000</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-5" aria-labelledby="it-5" hidden>
+      <div>
+        <span class="meta">مثال توضيحي · المعدات والتأجير والورش</span>
+        <h3>معدة واحدة. سجلّها الكامل.</h3>
+        <p>طلب الخدمة وإصلاح الورشة والتسليم للعميل في أمر عمل واحد. تتجمع قطع الغيار والعمالة وفترات التوقف في تكلفة الصيانة لكل معدة وتكلفة التشغيل لكل ساعة.</p>
+        <ol class="flow"><li>طلب الخدمة</li><li>تعيين الفني</li><li>إنجاز العمل</li><li>التسليم للعميل</li></ol>
+        <a class="try" href="#demo" style="color:var(--blue-text)">جرّبه في العرض التفاعلي أدناه <span class="flip">›</span></a>
+      </div>
+      <div class="mini-rows"><div><span>المعدة</span><span>حفّارة · 8,420 ساعة</span></div><div><span>تكلفة أمر العمل</span><span class="ltr">BHD 2,860.000</span></div><div><span>تكلفة التشغيل / ساعة</span><span class="ltr">BHD 14.200</span></div><div><span>تنبيه الذكاء الاصطناعي</span><span>أعلى من متوسط الأسطول بـ 22%</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMOS -->
+<section class="sec sec-soft" id="demo">
+  <div class="wrap">
+    <span class="kicker">جرّب بنفسك</span>
+    <h2 class="h-lg">شاهد القيمة<br>في أقل من دقيقة.</h2>
+    <p class="lead" style="max-width:640px;margin-top:16px">عرضان قصيران لما سيقوم به فريقك يومياً. بلا تسجيل — فقط اكتب واضغط.</p>
+    <div class="demo-tabs" role="tablist" aria-label="العروض التفاعلية">
+      <button type="button" role="tab" id="dt-1" aria-controls="dp-1" aria-selected="true">أعمال الموقع ← فاتورة معتمدة</button>
+      <button type="button" role="tab" id="dt-2" aria-controls="dp-2" aria-selected="false" tabindex="-1">طلب خدمة ← تسليم للعميل</button>
+    </div>
+
+    <!-- Demo 1 -->
+    <div class="demo" role="tabpanel" id="dp-1" aria-labelledby="dt-1" data-demo="site" data-rate="4.5" data-contract="2400" data-prev="1150" data-txt-pending="بانتظار الاعتماد" data-txt-approved="معتمد">
+      <div>
+        <span class="ctx">مقاول · أعمال الطابوق، الطابق الثالث</span>
+        <h3 style="margin-top:8px">1. أدخل الأعمال المنجزة هذا الأسبوع</h3>
+        <div class="demo-facts">
+          <div><small>كمية العقد</small><b class="ltr">2,400 m²</b></div>
+          <div><small>المعتمد سابقاً</small><b class="ltr">1,150 m²</b></div>
+          <div><small>سعر الوحدة</small><b class="ltr">BHD 4.500</b></div>
+        </div>
+        <label for="site-qty">المنجز هذا الأسبوع (m²)</label>
+        <input id="site-qty" type="number" inputmode="decimal" min="1" max="1250" step="1" value="320" data-qty>
+        <p class="err" data-error hidden>أدخل كمية بين 1 و1,250 m² (المتبقي من العقد).</p>
+        <div class="progress" aria-hidden="true"><i data-bar style="width:60%"></i></div>
+        <div class="progress-label"><span>نسبة إنجاز العقد</span><span data-pct>61.3%</span></div>
+        <h3 style="margin-top:22px">2. اعتمدها</h3>
+        <div class="demo-actions">
+          <button type="button" class="btn btn-grad" data-approve>اعتماد المشرف</button>
+          <button type="button" class="btn btn-ghost" data-reset>ابدأ من جديد</button>
+        </div>
+      </div>
+      <div>
+        <h3>3. الفاتورة تتحدّث تلقائياً</h3>
+        <div class="inv" tabindex="-1" aria-live="polite" style="margin-top:14px">
+          <div class="head"><b>فاتورة <span class="ltr">INV-2048</span></b><span class="state" data-state>بانتظار الاعتماد</span></div>
+          <div class="row"><span>أعمال الطابوق (m²)</span><span data-line class="ltr">320 × BHD 4.500</span></div>
+          <div class="row muted-when-pending"><span>المبلغ</span><span data-amount class="ltr">BHD 1,440.000</span></div>
+          <div class="row muted-when-pending"><span>ضريبة القيمة المضافة 10%</span><span data-vat class="ltr">BHD 144.000</span></div>
+          <div class="row total muted-when-pending"><span>الإجمالي</span><span data-total class="ltr">BHD 1,584.000</span></div>
+        </div>
+        <p class="demo-note">في نظامك تُرسل هذه الفاتورة إلى العميل تلقائياً، ويتحدّث تقرير الميزانية مقابل الفعلي للمشروع في Power BI. الأرقام توضيحية.</p>
+      </div>
+    </div>
+
+    <!-- Demo 2 -->
+    <div class="demo" role="tabpanel" id="dp-2" aria-labelledby="dt-2" data-demo="service" data-rate="12" hidden>
+      <div>
+        <span class="ctx">ورش · تأجير معدات · إدارة مرافق</span>
+        <ol class="svc-dots" style="margin-top:14px">
+          <li>الطلب</li><li>التعيين</li><li>الإنجاز</li><li>التسليم</li>
+        </ol>
+        <div class="svc-step" tabindex="-1" data-next="عيّن فنياً">
+          <h4>تم استلام طلب الخدمة</h4>
+          <p>يبلغ عميل: <b>«مولّد 500 kVA لا يعمل.»</b> يُسجَّل الطلب مع الرقم التسلسلي للمعدة وسجل خدمتها الكامل.</p>
+          <div class="mini-rows"><div><span>الطلب</span><span class="ltr">SR-3312</span></div><div><span>الأولوية</span><span>عالية</span></div><div><span>آخر صيانة</span><span>قبل 4 أشهر</span></div></div>
+        </div>
+        <div class="svc-step" tabindex="-1" data-next="أنجز العمل" hidden>
+          <h4>تم تعيين الفني</h4>
+          <p>يستلم أقرب فني مؤهل المهمة على هاتفه مع الموقع وقائمة القطع. ويستلم العميل رسالة نصية بموعد الوصول.</p>
+          <div class="mini-rows"><div><span>الفني</span><span>الفريق الميداني 2</span></div><div><span>الوصول</span><span>خلال ساعتين</span></div><div><span>إشعار العميل</span><span>تم</span></div></div>
+        </div>
+        <div class="svc-step" tabindex="-1" data-next="سلّم للعميل" hidden>
+          <h4>تم إنجاز العمل — أدخل التفاصيل</h4>
+          <p>غيّر الساعات أو قيمة القطع وشاهد الفاتورة تتحدّث.</p>
+          <div class="svc-fields">
+            <div><label for="svc-h">ساعات العمل</label><input id="svc-h" type="number" inputmode="decimal" min="0" step="0.5" value="3" data-labour></div>
+            <div><label for="svc-p">قطع الغيار (BHD)</label><input id="svc-p" type="number" inputmode="decimal" min="0" step="0.5" value="85" data-parts></div>
+          </div>
+        </div>
+        <div class="svc-step" tabindex="-1" hidden>
+          <h4>التسليم للعميل</h4>
+          <div class="signed"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>وقّع العميل على هاتف الفني</div>
+          <p>يُرسل تقرير التسليم مع الصور إلى العميل بالبريد، وتُصدر الفاتورة، ويُحدَّث سجل المعدة.</p>
+        </div>
+        <div class="demo-actions">
+          <button type="button" class="btn btn-grad" data-next>عيّن فنياً</button>
+          <button type="button" class="btn btn-ghost" data-reset hidden>ابدأ من جديد</button>
+        </div>
+      </div>
+      <div>
+        <h3>تكلفة المهمة — مباشرة</h3>
+        <div class="inv" aria-live="polite" style="margin-top:14px">
+          <div class="head"><b>أمر عمل <span class="ltr">WO-5120</span></b></div>
+          <div class="row"><span>العمالة (<span class="ltr">BHD 12.000</span> / ساعة)</span><span data-l-amt class="ltr">BHD 36.000</span></div>
+          <div class="row"><span>قطع الغيار</span><span data-p-amt class="ltr">BHD 85.000</span></div>
+          <div class="row"><span>المجموع الفرعي</span><span data-sub class="ltr">BHD 121.000</span></div>
+          <div class="row"><span>ضريبة القيمة المضافة 10%</span><span data-vat class="ltr">BHD 12.100</span></div>
+          <div class="row total"><span>الإجمالي</span><span data-total class="ltr">BHD 133.100</span></div>
+        </div>
+        <p class="demo-note">كل مهمة تُضاف إلى تكلفة صيانة المعدة وتقارير إنتاجية فريقك. الأرقام توضيحية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THREE SERVICES -->
+<section class="sec sec-dark" id="services">
+  <div class="wrap">
+    <span class="kicker reveal">ما نقدّمه</span>
+    <h2 class="h-lg reveal d1">ثلاث طرق ندفع بها<br>أعمالك إلى الأمام.</h2>
+    <div class="pillars">
+      <article class="pillar p-d365 reveal">
+        <span class="num">01 · Dynamics 365 ومنصة Power</span>
+        <h3>أدر أعمالك على منصة واحدة.</h3>
+        <p>المبيعات والمخزون والمشاريع والخدمة والمالية — مع Power BI للتقارير وPower Automate للاعتمادات والتنبيهات.</p>
+        <a href="services.html#d365">اعرف المزيد <span class="flip">›</span></a>
+      </article>
+      <article class="pillar p-apps reveal d1">
+        <span class="num">02 · التطبيقات المخصصة</span>
+        <h3>تطبيقات تناسب طريقة عمل فريقك.</h3>
+        <p>تقارير المواقع والفحوصات والمخزون بالباركود والاعتمادات — تطبيقات بسيطة يستخدمها فريقك فعلاً، في الموقع أو المستودع.</p>
+        <a href="services.html#apps">اعرف المزيد <span class="flip">›</span></a>
+      </article>
+      <article class="pillar p-ai reveal d2">
+        <span class="num">03 · الذكاء الاصطناعي</span>
+        <h3>اكتشف المشكلات قبل أن تكلّفك.</h3>
+        <p>توقعات، وتنبيهات مبكرة لتجاوز التكاليف، وملخصات للتقارير — ذكاء اصطناعي عملي على بياناتك.</p>
+        <a href="services.html#ai">اعرف المزيد <span class="flip">›</span></a>
+      </article>
+    </div>
+    <div class="tech-row" style="margin-top:40px"><span>Dynamics 365</span><span>Power BI</span><span>Power Automate</span><span>Power Apps</span><span>Microsoft 365</span><span>Azure</span><span>Copilot</span></div>
+  </div>
+</section>
+
+<!-- FOUNDERS -->
+<section class="sec sec-dark center" id="founders" style="padding-top:40px">
+  <div class="wrap">
+    <p style="font-size:18px;font-weight:600;color:var(--on-dark)">خلف كل مشروع</p>
+    <p class="bignum zoom">25+</p>
+    <p class="bignum-unit">عاماً من الخبرة التشغيلية</p>
+    <div class="founder-mini">
+      <div><b>مهندس ميكانيكي</b><span>أكثر من 25 عاماً في المعدات الإنشائية والورش والخدمة الميدانية، في خدمة المقاولين والتجار والعملاء الصناعيين في الخليج.</span></div>
+      <div><b>مهندس برمجيات</b><span>حاصل على الماجستير في هندسة البرمجيات، ويدير شركته الخاصة في الولايات المتحدة المتخصصة في Dynamics 365 والتطبيقات المخصصة والذكاء الاصطناعي.</span></div>
+    </div>
+    <p style="margin-top:26px"><a class="link-more" href="about.html">تعرّف على {{ ar.short }} <span class="flip">›</span></a></p>
+  </div>
+</section>
+
+<!-- CONSULTATION -->
+<section class="sec sec-white">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 class="h-md">لنلقِ نظرة على أعمالك معاً.</h2>
+        <p>احجز استشارة مجانية مدتها 45 دقيقة. سنراجع طريقة إدارتك للطلبات والمشاريع والتكاليف اليوم، ونقترح خطوة أولى عملية — بالعربية أو الإنجليزية.</p>
+      </div>
+      <a class="btn btn-light" href="contact.html">احجز استشارة مجانية</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">مملكة البحرين</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="services.html#d365">Dynamics 365 ومنصة Power</a></li><li><a href="services.html#apps">التطبيقات المخصصة</a></li><li><a href="services.html#ai">الذكاء الاصطناعي</a></li><li><a href="services.html#by-industry">حسب القطاع</a></li></ul></div>
+      <div><h4>الشركة</h4><ul><li><a href="about.html">من نحن</a></li><li><a href="index.html#industries">القطاعات</a></li><li><a href="index.html#demo">جرّب العرض التفاعلي</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+      <div><h4>تواصل معنا</h4><ul><li>مملكة البحرين</li><li><a href="contact.html">احجز استشارة ‹</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">السجل التجاري <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> جميع الحقوق محفوظة.</span><span><a href="privacy.html">إشعار الخصوصية</a></span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

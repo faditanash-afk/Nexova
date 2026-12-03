@@ -1,21 +1,57 @@
-name: Publish NEXFORMA
+name: Website
+
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
-  pages: write
-  id-token: write
+
 jobs:
-  publish:
+  verify:
     runs-on: ubuntu-latest
-    environment: github-pages
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q nexforma-website.zip -d extracted && test -f extracted/nexforma-site/index.html
-      - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test both languages and a sample rebrand
+        run: python -m unittest discover -s tests -v
+      - name: Build website
+        run: python build.py
+
+  publish:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read Pages URL
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Build for the configured Pages address
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python build.py --base-url "$SITE_URL"
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: extracted/nexforma-site
-      - uses: actions/deploy-pages@v4
+          path: site
+      - name: Publish to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="services.html">
+<link rel="alternate" hreflang="ar" href="ar/services.html">
+<link rel="alternate" hreflang="x-default" href="services.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ en.company }} — home"><img src="{{ asset.logo }}" alt="{{ en.legal }}" width="200" height="53"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="index.html#industries">Industries</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="ar/services.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Book a call</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" data-open="Open menu" data-close="Close menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#industries">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a class="lang-switch" href="ar/services.html" lang="ar" hreflang="ar">العربية</a>
+</nav>
+
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--cyan)">Services</span>
+    <h1 class="h-lg" style="max-width:920px">Three services. Built around how your business really works.</h1>
+    <p class="lead">Every engagement starts with a fixed-scope discovery, so you know cost and timeline before we build.</p>
+    <div class="chips">
+      <a href="#d365">Dynamics 365 &amp; Power Platform</a><a href="#apps">Custom apps</a><a href="#ai">AI</a><a href="#by-industry">By industry</a><a href="#plans">Support plans</a>
+    </div>
+  </div>
+</section>
+
+<!-- 01 D365 & POWER PLATFORM -->
+<section class="sec sec-white" id="d365">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-copy">
+        <span class="kicker reveal">01 — Business applications</span>
+        <h2 class="h-md reveal d1">Dynamics 365 &amp; Power Platform</h2>
+        <p class="lead reveal d2">One Microsoft platform for customers, sales, stock, projects, service and finance — with Power BI to see the numbers and Power Automate to move the work along.</p>
+      </div>
+      <div class="split-media zoom"><div class="ui-card">
+        <div class="ui-row" style="justify-content:space-between"><b style="font-family:var(--display);font-size:18px">Project — Residential tower</b><span class="pill pill-blue">On track</span></div>
+        <div class="ui-stats">
+          <div class="ui-stat"><small>Budget</small><b style="font-size:17px">BHD 1.84M</b></div>
+          <div class="ui-stat"><small>Actual</small><b style="font-size:17px">BHD 1.62M</b></div>
+          <div class="ui-stat"><small>Complete</small><b style="font-size:17px">81%</b></div>
+        </div>
+        <div class="ui-list">
+          <div><span>Change order CO-07</span><span>Awaiting approval</span></div>
+          <div><span>Subcontractor invoice</span><span class="pill pill-green">Approved in Teams</span></div>
+          <div><span>Margin to date</span><span>14.2%</span></div>
+        </div>
+        <p style="font-size:12px;color:#456174;margin-top:14px">Illustrative example</p>
+      </div></div>
+    </div>
+    <div class="grid g-3" style="margin-top:48px">
+      <div class="card reveal">
+        <div class="ico-box ib-violet"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Dynamics 365</h3>
+        <p>Sales, Business Central, Project Operations, Field Service and Customer Service — inventory, purchasing, projects, job costing, service and multi-branch finance with GCC VAT.</p>
+      </div>
+      <div class="card reveal d1">
+        <div class="ico-box ib-blue"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Power BI</h3>
+        <p>Dashboards for sales, margin, stock, project budget vs actual, cost per job and cash — across every branch, updated live.</p>
+      </div>
+      <div class="card reveal d2">
+        <div class="ico-box ib-cyan"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A7EA4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>Power Automate</h3>
+        <p>Purchase and expense approvals in Teams, alerts for overdue orders and jobs, automatic invoices, reminders and customer updates.</p>
+      </div>
+    </div>
+    <p class="reveal" style="margin-top:20px;color:var(--muted);font-size:15px">Also included: Power Apps, Microsoft 365 setup, SharePoint and Teams integration.</p>
+  </div>
+</section>
+
+<!-- 02 CUSTOM APPS -->
+<section class="sec sec-soft" id="apps">
+  <div class="wrap split rev">
+    <div class="split-copy">
+      <span class="kicker reveal">02 — Built for you</span>
+      <h2 class="h-md reveal d1">Custom apps</h2>
+      <p class="lead reveal d2">Simple, fast apps for the jobs off-the-shelf software doesn't fit — designed with your site, warehouse and workshop teams, connected to your Microsoft systems.</p>
+      <ul class="ticks reveal d3">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Site daily reports</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Inspections with photos</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Barcode receiving &amp; stock counts</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Store &amp; tool issuing</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Management dashboards</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Requests &amp; approvals</li>
+      </ul>
+    </div>
+    <div class="split-media zoom"><div class="ui-card" style="max-width:380px;margin:0 auto;border-radius:34px">
+        <p style="font-size:13px;font-weight:600;color:#456174;letter-spacing:.05em">GOODS RECEIPT · WAREHOUSE 2</p>
+        <b style="font-family:var(--display);font-size:22px;display:block;margin:6px 0 16px">PO-4418 · 12 lines</b>
+        <div class="ui-list">
+          <div><span>Scanned</span><span>10 of 12</span></div>
+          <div><span>Short delivery</span><span>2 lines flagged</span></div>
+          <div><span>Photo of damage</span><span>Attached</span></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:18px"><span class="btn btn-primary btn-sm" style="flex:1">Scan item</span><span class="btn btn-ghost btn-sm" style="flex:1">Post receipt</span></div>
+        <p style="font-size:12px;color:#456174;margin-top:14px">Illustrative example</p>
+      </div></div>
+  </div>
+</section>
+
+<!-- 03 AI -->
+<section class="sec sec-navy" id="ai">
+  <div class="wrap split">
+    <div class="split-copy">
+      <span class="kicker reveal">03 — Intelligence</span>
+      <h2 class="h-md reveal d1">AI</h2>
+      <p class="lead reveal d2">Practical AI on your own data — no science projects. We start with one clear question, like "which items will run out next month?" or "which projects are heading over budget?"</p>
+      <ul class="ticks reveal d3" style="color:#E3EAFB">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Demand &amp; reorder forecasts</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Report &amp; contract summaries</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cost anomaly flags</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Copilot in Dynamics 365</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cost overrun warnings</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Solution architecture</li>
+      </ul>
+    </div>
+    <div class="split-media zoom"><div class="ui-card">
+        <div class="ui-row"><div class="avatar" style="background:#E0F8FE;color:#0A7EA4">AI</div><b style="font-family:var(--display);font-size:18px">This week's insights</b></div>
+        <div class="ui-list" style="margin-top:16px;gap:14px">
+          <div><span>18 items will run out within 3 weeks at current sales</span><span class="pill pill-blue">Reorder</span></div>
+          <div><span>2 projects trending 6% over budget on materials</span><span class="pill" style="background:#FDECEC;color:#B42318">Review</span></div>
+          <div><span>Excavator EX-12 maintenance cost above fleet average</span><span class="pill pill-blue">Plan</span></div>
+        </div>
+        <p style="font-size:12px;color:#456174;margin-top:14px">Illustrative example</p>
+      </div></div>
+  </div>
+</section>
+
+<!-- BY INDUSTRY -->
+<section class="sec sec-white" id="by-industry">
+  <div class="wrap">
+    <span class="kicker reveal">By industry</span>
+    <h2 class="h-md reveal d1" style="max-width:820px">What we typically build — and which service covers it.</h2>
+    <div class="grid g-4" style="margin-top:44px">
+      <div class="card reveal"><h3 style="margin-top:0">Trading &amp; distribution</h3><p>Orders, multi-warehouse stock, purchasing, margin by customer and product, reorder forecasts.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power BI · AI</p></div>
+      <div class="card reveal d1"><h3 style="margin-top:0">Building construction</h3><p>Project budgets, change orders, subcontractor invoices, site reports and approvals.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power Automate · Custom apps</p></div>
+      <div class="card reveal d2"><h3 style="margin-top:0">Road &amp; infrastructure</h3><p>Progress by section, materials, crews, plant and cost per kilometre.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Custom apps · Power BI · AI</p></div>
+      <div class="card reveal"><h3 style="margin-top:0">Manufacturing &amp; industrial</h3><p>Production orders, bills of materials, quality checks and maintenance.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Custom apps</p></div>
+      <div class="card reveal d1"><h3 style="margin-top:0">Logistics &amp; transport</h3><p>Shipments, fleet, fuel, drivers and proof of delivery on mobile.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Custom apps · Power Automate</p></div>
+      <div class="card reveal d2"><h3 style="margin-top:0">Equipment, fleets &amp; workshops</h3><p>Work orders, service contracts, maintenance cost and operating cost per hour.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power BI · AI</p></div>
+      <div class="card reveal"><h3 style="margin-top:0">Ready-mix &amp; building materials</h3><p>Orders, truck dispatch, signed delivery tickets and quantities ready to invoice.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Custom apps · Dynamics 365 · Power Automate</p></div>
+      <div class="card reveal d1"><h3 style="margin-top:0">Real estate &amp; facilities</h3><p>Leases, maintenance requests, PM schedules and technician dispatch.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power Automate</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-soft" id="process">
+  <div class="wrap">
+    <span class="kicker reveal">How we work</span>
+    <h2 class="h-md reveal d1" style="max-width:720px">A clear path from first conversation to go-live.</h2>
+    <div class="grid g-5" style="margin-top:48px">
+      <div class="step reveal" style="border-color:#1241C4"><b style="color:#1241C4">01</b><h3>Discover</h3><p>Workshops to map processes, pain points and goals.</p></div>
+      <div class="step reveal d1" style="border-color:#0878B9"><b style="color:#1241C4">02</b><h3>Design</h3><p>A blueprint, fixed scope and timeline you sign off on.</p></div>
+      <div class="step reveal d2" style="border-color:#008FEC"><b>03</b><h3>Build</h3><p>Configured in short sprints, with regular demos.</p></div>
+      <div class="step reveal d3" style="border-color:#0EA5D9"><b style="color:#0A7EA4">04</b><h3>Adopt</h3><p>Data migration and training in English and Arabic.</p></div>
+      <div class="step reveal d3" style="border-color:#00EEF6"><b style="color:#0A7EA4">05</b><h3>Evolve</h3><p>Ongoing support as your business grows.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="plans">
+  <div class="wrap">
+    <span class="kicker reveal">Support plans</span>
+    <h2 class="h-md reveal d1" style="margin-bottom:44px">Stay supported after go-live.</h2>
+    <div class="plans-grid">
+      <div class="plan reveal"><h3>Essential</h3><p class="who">For small teams with a stable setup.</p><p class="price">Monthly <small>· quoted to your size</small></p><ul><li>✓ Fixed monthly block of support hours</li><li>✓ Business-hours response</li><li>✓ Monthly health check</li></ul><a class="btn btn-ghost" href="contact.html">Talk to us</a></div>
+      <div class="plan featured reveal d1"><span class="badge">Most popular</span><h3>Growth</h3><p class="who">For teams actively improving their systems.</p><p class="price">Monthly <small>· quoted to your size</small></p><ul><li>✓ Larger block of support &amp; change hours</li><li>✓ Priority response</li><li>✓ Quarterly roadmap review</li><li>✓ User training</li></ul><a class="btn btn-light" href="contact.html">Talk to us</a></div>
+      <div class="plan reveal d2"><h3>Dedicated</h3><p class="who">A named consultant embedded with your team.</p><p class="price">Custom</p><ul><li>✓ Dedicated consultant</li><li>✓ Agreed SLA</li><li>✓ Ongoing development</li></ul><a class="btn btn-ghost" href="contact.html">Talk to us</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white">
+  <div class="wrap">
+    <h2 class="h-md center reveal">Common questions</h2>
+    <div class="faq">
+      <div class="faq-item"><button type="button" aria-expanded="true" aria-controls="faq1">Do I need Dynamics 365 to use Power BI or your custom apps?<span aria-hidden="true">+</span></button><p class="ans" id="faq1">No. We can connect Power BI and custom apps to the systems and spreadsheets you already have, and move to Dynamics 365 later if it makes sense.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq2">Is {{ en.short }} only for construction or equipment companies?<span aria-hidden="true">+</span></button><p class="ans" id="faq2" hidden>No. We work with trading and distribution companies, contractors, industrial firms, logistics, facilities and service businesses — anywhere orders, projects, stock or costs need to be under control.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq3">How long does a typical implementation take?<span aria-hidden="true">+</span></button><p class="ans" id="faq3" hidden>It depends on scope. After a short discovery we agree a fixed scope, timeline and price with you — before any build work starts.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq5">Who will actually do the work?<span aria-hidden="true">+</span></button><p class="ans" id="faq5" hidden>The founders, directly. Business processes are designed by an engineer with 25+ years of operations experience; the software is built with a software engineer who runs his own Dynamics 365 and AI company in the United States.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq4">Do you provide training in Arabic?<span aria-hidden="true">+</span></button><p class="ans" id="faq4" hidden>Yes — user training and guides are available in English and Arabic.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div><h2 class="h-md">Not sure where to start?</h2><p>Book a free 45-minute discovery call. We'll look at how you track orders, projects and costs today and suggest a practical first step.</p></div>
+      <a class="btn btn-light" href="contact.html">Book a consultation</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ en.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">Kingdom of Bahrain</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html#d365">Dynamics 365 &amp; Power Platform</a></li><li><a href="services.html#apps">Custom apps</a></li><li><a href="services.html#ai">AI</a></li><li><a href="services.html#by-industry">By industry</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="index.html#industries">Industries</a></li><li><a href="index.html#demo">Try the demo</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li>Kingdom of Bahrain</li><li><a href="contact.html">Book a consultation ›</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">Commercial registration (CR) <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> All rights reserved.</span><span><a href="privacy.html">Privacy notice</a></span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

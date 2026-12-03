@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="../contact.html">
+<link rel="alternate" hreflang="ar" href="contact.html">
+<link rel="alternate" hreflang="x-default" href="../contact.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="../css/styles.css?v=rtl-scroll-2">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ ar.company }} — الصفحة الرئيسية"><img src="{{ asset.logo }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="index.html#industries">القطاعات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html" aria-current="page">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="../contact.html" lang="en" hreflang="en">English</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">احجز مكالمة</a>
+      <button class="menu-btn" type="button" aria-label="فتح القائمة" data-open="فتح القائمة" data-close="إغلاق القائمة" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="قائمة الجوال" hidden>
+  <a href="index.html">الرئيسية</a>
+  <a href="services.html">الخدمات</a>
+  <a href="index.html#industries">القطاعات</a>
+  <a href="about.html">من نحن</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a class="lang-switch" href="../contact.html" lang="en" hreflang="en">English</a>
+</nav>
+
+<main id="main">
+<section class="sec sec-soft" style="padding-top:96px">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">تواصل معنا</span>
+      <h1 class="h-lg">لنتحدث عن نظامك القادم.</h1>
+      <p class="lead" style="margin-top:20px">أخبرنا قليلاً عن شركتك، وسنعود إليك خلال يوم عمل واحد لترتيب مكالمة استكشافية مجانية مدتها 45 دقيقة.</p>
+      <div class="info-list">
+        <div class="contact-details"><small>البريد الإلكتروني</small><a dir="ltr" href="mailto:{{ contact.email }}">{{ contact.email }}</a><small>السجل التجاري</small><bdi dir="ltr">{{ contact.cr }}</bdi></div>
+        <div class="info"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>المكتب</small><b>{{ contact.addressAr }}</b></div></div>
+        <div class="info"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><small>أيام العمل</small><b>من الأحد إلى الخميس</b></div></div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <form id="contact-form" data-endpoint="" data-email="{{ contact.email }}" data-msg-none="يرجى مراسلتنا أو الاتصال بنا باستخدام البيانات في هذه الصفحة." data-msg-mailto="يتم الآن فتح تطبيق البريد لديك وطلبك مكتوب — فقط اضغط إرسال." data-msg-sending="جارٍ الإرسال…" data-msg-error="عذراً، حدث خطأ. يرجى مراسلتنا أو الاتصال بنا بدلاً من ذلك." novalidate>
+        <h2>احجز استشارة</h2>
+        <div class="fields">
+          <div class="field"><label for="f-name">الاسم الكامل</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-company">الشركة</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="f-email">البريد الإلكتروني للعمل</label><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" required></div>
+          <div class="field"><label for="f-phone">الهاتف</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+973" dir="ltr"></div>
+          <fieldset class="field full">
+            <legend>ما الذي يهمك؟</legend>
+            <div class="topic-chips">
+              <label><input type="checkbox" name="topics" value="Dynamics 365" checked><span>Dynamics 365</span></label>
+              <label><input type="checkbox" name="topics" value="Power BI"><span>لوحات Power BI</span></label>
+              <label><input type="checkbox" name="topics" value="Power Automate"><span>Power Automate</span></label>
+              <label><input type="checkbox" name="topics" value="Custom apps"><span>التطبيقات المخصصة</span></label>
+              <label><input type="checkbox" name="topics" value="AI"><span>الذكاء الاصطناعي</span></label>
+              <label><input type="checkbox" name="topics" value="Inventory and trading"><span>المخزون والتجارة</span></label>
+              <label><input type="checkbox" name="topics" value="Projects and job costing"><span>المشاريع وتكلفة الأعمال</span></label>
+              <label><input type="checkbox" name="topics" value="Equipment and workshops"><span>المعدات والورش</span></label>
+              <label><input type="checkbox" name="topics" value="Support"><span>باقة دعم</span></label>
+            </div>
+          </fieldset>
+          <div class="field full"><label for="f-size">حجم الشركة</label><select id="f-size" name="size"><option>1–20 موظفاً</option><option>21–100 موظف</option><option>101–500 موظف</option><option>أكثر من 500 موظف</option></select></div>
+          <div class="field full"><label for="f-msg">أخبرنا عن مشروعك</label><textarea id="f-msg" name="message" rows="4" placeholder="ما الذي تستخدمه اليوم، وما الذي تريد تحسينه؟"></textarea></div>
+        </div>
+        <button class="btn btn-grad" type="submit" style="width:100%;margin-top:24px;min-height:54px">فتح مسودة البريد</button>
+        <p class="form-note" id="form-status" role="status" aria-live="polite">يفتح الزر مسودة الطلب في تطبيق بريدك. اضغط إرسال داخل التطبيق لإيصالها إلينا. <a href="privacy.html">إشعار الخصوصية</a>.</p>
+      </form>
+      <div class="form-done" id="form-done" tabindex="-1" hidden>
+        <div class="done-ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0B7A55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2>شكراً لك — تم استلام طلبك.</h2>
+        <p style="color:var(--muted);margin-top:10px">سيتواصل معك أحد مستشاري {{ ar.short }} خلال يوم عمل واحد.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">مملكة البحرين</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="services.html#d365">Dynamics 365 ومنصة Power</a></li><li><a href="services.html#apps">التطبيقات المخصصة</a></li><li><a href="services.html#ai">الذكاء الاصطناعي</a></li><li><a href="services.html#by-industry">حسب القطاع</a></li></ul></div>
+      <div><h4>الشركة</h4><ul><li><a href="about.html">من نحن</a></li><li><a href="index.html#industries">القطاعات</a></li><li><a href="index.html#demo">جرّب العرض التفاعلي</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+      <div><h4>تواصل معنا</h4><ul><li>مملكة البحرين</li><li><a href="contact.html">احجز استشارة ‹</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">السجل التجاري <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> جميع الحقوق محفوظة.</span><span><a href="privacy.html">إشعار الخصوصية</a></span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
