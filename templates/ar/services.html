@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="../services.html">
+<link rel="alternate" hreflang="ar" href="services.html">
+<link rel="alternate" hreflang="x-default" href="../services.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="../css/styles.css?v=rtl-scroll-2">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ ar.company }} — الصفحة الرئيسية"><img src="{{ asset.logo }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html" aria-current="page">الخدمات</a></li>
+        <li><a href="index.html#industries">القطاعات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="../services.html" lang="en" hreflang="en">English</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">احجز مكالمة</a>
+      <button class="menu-btn" type="button" aria-label="فتح القائمة" data-open="فتح القائمة" data-close="إغلاق القائمة" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="قائمة الجوال" hidden>
+  <a href="index.html">الرئيسية</a>
+  <a href="services.html">الخدمات</a>
+  <a href="index.html#industries">القطاعات</a>
+  <a href="about.html">من نحن</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a class="lang-switch" href="../services.html" lang="en" hreflang="en">English</a>
+</nav>
+
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--cyan)">الخدمات</span>
+    <h1 class="h-lg" style="max-width:920px">ثلاث خدمات. مصمّمة حول طريقة عمل شركتك فعلاً.</h1>
+    <p class="lead">يبدأ كل مشروع بمرحلة دراسة محددة النطاق، لتعرف التكلفة والجدول الزمني قبل أن نبدأ التنفيذ.</p>
+    <div class="chips">
+      <a href="#d365">Dynamics 365 ومنصة Power</a><a href="#apps">التطبيقات المخصصة</a><a href="#ai">الذكاء الاصطناعي</a><a href="#by-industry">حسب القطاع</a><a href="#plans">باقات الدعم</a>
+    </div>
+  </div>
+</section>
+
+<!-- 01 D365 & POWER PLATFORM -->
+<section class="sec sec-white" id="d365">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-copy">
+        <span class="kicker reveal">01 — تطبيقات الأعمال</span>
+        <h2 class="h-md reveal d1">Dynamics 365 ومنصة Power</h2>
+        <p class="lead reveal d2">منصة Microsoft واحدة للعملاء والمبيعات والمخزون والمشاريع والخدمة والمالية — مع Power BI لرؤية الأرقام وPower Automate لتسريع سير العمل.</p>
+      </div>
+      <div class="split-media zoom"><div class="ui-card">
+        <div class="ui-row" style="justify-content:space-between"><b style="font-family:var(--display);font-size:18px">مشروع — برج سكني</b><span class="pill pill-blue">ضمن الخطة</span></div>
+        <div class="ui-stats">
+          <div class="ui-stat"><small>الميزانية</small><b style="font-size:17px" class="ltr">BHD 1.84M</b></div>
+          <div class="ui-stat"><small>الفعلي</small><b style="font-size:17px" class="ltr">BHD 1.62M</b></div>
+          <div class="ui-stat"><small>الإنجاز</small><b style="font-size:17px" class="ltr">81%</b></div>
+        </div>
+        <div class="ui-list">
+          <div><span>أمر التغيير <span class="ltr">CO-07</span></span><span>بانتظار الاعتماد</span></div>
+          <div><span>فاتورة مقاول الباطن</span><span class="pill pill-green">اعتُمدت عبر Teams</span></div>
+          <div><span>هامش الربح حتى الآن</span><span class="ltr">14.2%</span></div>
+        </div>
+        <p style="font-size:12px;color:#456174;margin-top:14px">مثال توضيحي</p>
+      </div></div>
+    </div>
+    <div class="grid g-3" style="margin-top:48px">
+      <div class="card reveal">
+        <div class="ico-box ib-violet"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Dynamics 365</h3>
+        <p>Sales وBusiness Central وProject Operations وField Service وCustomer Service — المخزون والمشتريات والمشاريع وتكلفة الأعمال والخدمة والمالية متعددة الفروع مع ضريبة القيمة المضافة الخليجية.</p>
+      </div>
+      <div class="card reveal d1">
+        <div class="ico-box ib-blue"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Power BI</h3>
+        <p>لوحات للمبيعات والأرباح والمخزون والميزانية مقابل الفعلي للمشاريع وتكلفة كل عمل والسيولة — لجميع الفروع ومحدّثة لحظياً.</p>
+      </div>
+      <div class="card reveal d2">
+        <div class="ico-box ib-cyan"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A7EA4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>Power Automate</h3>
+        <p>اعتماد المشتريات والمصروفات عبر Teams، وتنبيهات للطلبات والأعمال المتأخرة، وفواتير تلقائية، وتذكيرات، وإشعارات للعملاء.</p>
+      </div>
+    </div>
+    <p class="reveal" style="margin-top:20px;color:var(--muted);font-size:15px">ويشمل أيضاً: Power Apps، وإعداد Microsoft 365، والتكامل مع SharePoint وTeams.</p>
+  </div>
+</section>
+
+<!-- 02 CUSTOM APPS -->
+<section class="sec sec-soft" id="apps">
+  <div class="wrap split rev">
+    <div class="split-copy">
+      <span class="kicker reveal">02 — مبنية لك</span>
+      <h2 class="h-md reveal d1">التطبيقات المخصصة</h2>
+      <p class="lead reveal d2">تطبيقات بسيطة وسريعة للأعمال التي لا تناسبها البرامج الجاهزة — نصممها مع فرق المواقع والمستودعات والورش، ومتصلة بأنظمة Microsoft لديك.</p>
+      <ul class="ticks reveal d3">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>التقارير اليومية للمواقع</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>الفحوصات مع الصور</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>الاستلام والجرد بالباركود</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>صرف المخازن والعدد</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>لوحات الإدارة</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>الطلبات والاعتمادات</li>
+      </ul>
+    </div>
+    <div class="split-media zoom"><div class="ui-card" style="max-width:380px;margin:0 auto;border-radius:34px">
+        <p style="font-size:13px;font-weight:600;color:#456174;letter-spacing:.05em">استلام بضاعة · المستودع 2</p>
+        <b style="font-family:var(--display);font-size:22px;display:block;margin:6px 0 16px"><span class="ltr">PO-4418</span> · 12 بنداً</b>
+        <div class="ui-list">
+          <div><span>تم مسحها</span><span>10 من 12</span></div>
+          <div><span>نقص في التوريد</span><span>بندان عليهما ملاحظة</span></div>
+          <div><span>صورة التلف</span><span>مرفقة</span></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:18px"><span class="btn btn-primary btn-sm" style="flex:1">مسح صنف</span><span class="btn btn-ghost btn-sm" style="flex:1">ترحيل الاستلام</span></div>
+        <p style="font-size:12px;color:#456174;margin-top:14px">مثال توضيحي</p>
+      </div></div>
+  </div>
+</section>
+
+<!-- 03 AI -->
+<section class="sec sec-navy" id="ai">
+  <div class="wrap split">
+    <div class="split-copy">
+      <span class="kicker reveal">03 — الذكاء</span>
+      <h2 class="h-md reveal d1">الذكاء الاصطناعي</h2>
+      <p class="lead reveal d2">ذكاء اصطناعي عملي على بياناتك — بلا مشاريع تجريبية بلا نهاية. نبدأ بسؤال واضح واحد، مثل: «ما الأصناف التي ستنفد الشهر القادم؟» أو «أي المشاريع تتجه لتجاوز الميزانية؟»</p>
+      <ul class="ticks reveal d3" style="color:#E3EAFB">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>توقع الطلب وإعادة الطلب</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ملخصات التقارير والعقود</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>رصد التكاليف غير الطبيعية</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Copilot داخل Dynamics 365</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>تنبيهات تجاوز التكاليف</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00EEF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>تصميم الحلول</li>
+      </ul>
+    </div>
+    <div class="split-media zoom"><div class="ui-card">
+        <div class="ui-row"><div class="avatar" style="background:#E0F8FE;color:#0A7EA4">AI</div><b style="font-family:var(--display);font-size:18px">رؤى هذا الأسبوع</b></div>
+        <div class="ui-list" style="margin-top:16px;gap:14px">
+          <div><span>18 صنفاً ستنفد خلال 3 أسابيع بمعدل البيع الحالي</span><span class="pill pill-blue">أعد الطلب</span></div>
+          <div><span>مشروعان يتجهان لتجاوز ميزانية المواد بـ 6%</span><span class="pill" style="background:#FDECEC;color:#B42318">راجِع</span></div>
+          <div><span>تكلفة صيانة الحفّارة <span class="ltr">EX-12</span> أعلى من متوسط الأسطول</span><span class="pill pill-blue">خطّط</span></div>
+        </div>
+        <p style="font-size:12px;color:#456174;margin-top:14px">مثال توضيحي</p>
+      </div></div>
+  </div>
+</section>
+
+<!-- BY INDUSTRY -->
+<section class="sec sec-white" id="by-industry">
+  <div class="wrap">
+    <span class="kicker reveal">حسب القطاع</span>
+    <h2 class="h-md reveal d1" style="max-width:820px">ما نبنيه عادةً — والخدمة التي تغطيه.</h2>
+    <div class="grid g-4" style="margin-top:44px">
+      <div class="card reveal"><h3 style="margin-top:0">التجارة والتوزيع</h3><p>الطلبات، والمخزون متعدد المستودعات، والمشتريات، والأرباح لكل عميل ومنتج، وتوقعات إعادة الطلب.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power BI · ذكاء اصطناعي</p></div>
+      <div class="card reveal d1"><h3 style="margin-top:0">المقاولات الإنشائية</h3><p>ميزانيات المشاريع، وأوامر التغيير، وفواتير مقاولي الباطن، وتقارير المواقع، والاعتمادات.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power Automate · تطبيقات مخصصة</p></div>
+      <div class="card reveal d2"><h3 style="margin-top:0">الطرق والبنية التحتية</h3><p>التقدم لكل مقطع، والمواد، والفرق، والمعدات، وتكلفة الكيلومتر.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">تطبيقات مخصصة · Power BI · ذكاء اصطناعي</p></div>
+      <div class="card reveal"><h3 style="margin-top:0">التصنيع والصناعة</h3><p>أوامر الإنتاج، وقوائم المواد، وفحوصات الجودة، والصيانة.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · تطبيقات مخصصة</p></div>
+      <div class="card reveal d1"><h3 style="margin-top:0">الخدمات اللوجستية والنقل</h3><p>الشحنات، والأسطول، والوقود، والسائقون، وإثبات التسليم عبر الجوال.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">تطبيقات مخصصة · Power Automate</p></div>
+      <div class="card reveal d2"><h3 style="margin-top:0">المعدات والأساطيل والورش</h3><p>أوامر العمل، وعقود الخدمة، وتكلفة الصيانة، وتكلفة التشغيل لكل ساعة.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power BI · ذكاء اصطناعي</p></div>
+      <div class="card reveal"><h3 style="margin-top:0">الخرسانة الجاهزة ومواد البناء</h3><p>الطلبات، وإرسال الشاحنات، وإيصالات التسليم الموقّعة، والكميات الجاهزة للفوترة.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">تطبيقات مخصصة · Dynamics 365 · Power Automate</p></div>
+      <div class="card reveal d1"><h3 style="margin-top:0">العقارات وإدارة المرافق</h3><p>عقود الإيجار، وطلبات الصيانة، وجداول الصيانة الوقائية، وتوزيع الفنيين.</p><p style="margin-top:14px;font-weight:600;color:var(--blue-text);font-size:14px">Dynamics 365 · Power Automate</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-soft" id="process">
+  <div class="wrap">
+    <span class="kicker reveal">طريقة عملنا</span>
+    <h2 class="h-md reveal d1" style="max-width:720px">مسار واضح من أول لقاء حتى التشغيل الفعلي.</h2>
+    <div class="grid g-5" style="margin-top:48px">
+      <div class="step reveal" style="border-color:#1241C4"><b style="color:#1241C4">01</b><h3>الاستكشاف</h3><p>ورش عمل لرسم الإجراءات وتحديد التحديات والأهداف.</p></div>
+      <div class="step reveal d1" style="border-color:#0878B9"><b style="color:#1241C4">02</b><h3>التصميم</h3><p>مخطط للحل بنطاق وجدول زمني ثابتين توافق عليهما.</p></div>
+      <div class="step reveal d2" style="border-color:#008FEC"><b>03</b><h3>التنفيذ</h3><p>إعداد على مراحل قصيرة مع عروض منتظمة.</p></div>
+      <div class="step reveal d3" style="border-color:#0EA5D9"><b style="color:#0A7EA4">04</b><h3>التبنّي</h3><p>ترحيل البيانات والتدريب بالعربية والإنجليزية.</p></div>
+      <div class="step reveal d3" style="border-color:#00EEF6"><b style="color:#0A7EA4">05</b><h3>التطوير</h3><p>دعم مستمر مع نمو أعمالك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="plans">
+  <div class="wrap">
+    <span class="kicker reveal">باقات الدعم</span>
+    <h2 class="h-md reveal d1" style="margin-bottom:44px">دعم مستمر بعد التشغيل.</h2>
+    <div class="plans-grid">
+      <div class="plan reveal"><h3>الأساسية</h3><p class="who">للفرق الصغيرة ذات الأنظمة المستقرة.</p><p class="price">شهرياً <small>· بسعر يناسب حجم شركتك</small></p><ul><li>✓ رصيد شهري ثابت من ساعات الدعم</li><li>✓ استجابة خلال ساعات العمل</li><li>✓ فحص شهري للنظام</li></ul><a class="btn btn-ghost" href="contact.html">تحدّث معنا</a></div>
+      <div class="plan featured reveal d1"><span class="badge">الأكثر طلباً</span><h3>النمو</h3><p class="who">للفرق التي تطوّر أنظمتها باستمرار.</p><p class="price">شهرياً <small>· بسعر يناسب حجم شركتك</small></p><ul><li>✓ رصيد أكبر من ساعات الدعم والتعديلات</li><li>✓ أولوية في الاستجابة</li><li>✓ مراجعة ربع سنوية لخطة التطوير</li><li>✓ تدريب المستخدمين</li></ul><a class="btn btn-light" href="contact.html">تحدّث معنا</a></div>
+      <div class="plan reveal d2"><h3>المخصّصة</h3><p class="who">مستشار مخصّص يعمل ضمن فريقك.</p><p class="price">حسب الطلب</p><ul><li>✓ مستشار مخصّص</li><li>✓ اتفاقية مستوى خدمة متفق عليها</li><li>✓ تطوير مستمر</li></ul><a class="btn btn-ghost" href="contact.html">تحدّث معنا</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white">
+  <div class="wrap">
+    <h2 class="h-md center reveal">أسئلة شائعة</h2>
+    <div class="faq">
+      <div class="faq-item"><button type="button" aria-expanded="true" aria-controls="faq1">هل أحتاج إلى Dynamics 365 لاستخدام Power BI أو تطبيقاتكم المخصصة؟<span aria-hidden="true">+</span></button><p class="ans" id="faq1">لا. يمكننا ربط Power BI والتطبيقات المخصصة بأنظمتك وجداولك الحالية، والانتقال إلى Dynamics 365 لاحقاً إذا كان ذلك مناسباً.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq2">هل {{ ar.short }} مخصصة لشركات المقاولات أو المعدات فقط؟<span aria-hidden="true">+</span></button><p class="ans" id="faq2" hidden>لا. نعمل مع شركات التجارة والتوزيع، والمقاولين، والشركات الصناعية، والخدمات اللوجستية، وإدارة المرافق، وشركات الخدمات — في كل مكان تحتاج فيه الطلبات أو المشاريع أو المخزون أو التكاليف إلى ضبط.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq3">كم يستغرق التنفيذ عادةً؟<span aria-hidden="true">+</span></button><p class="ans" id="faq3" hidden>يعتمد ذلك على النطاق. بعد دراسة قصيرة نتفق معك على نطاق وجدول زمني وسعر ثابت — قبل البدء بأي عمل.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq5">من سينفّذ العمل فعلياً؟<span aria-hidden="true">+</span></button><p class="ans" id="faq5" hidden>المؤسسون مباشرة. يصمّم الإجراءات مهندس يمتلك خبرة تشغيلية تزيد على 25 عاماً، وتُبنى البرمجيات مع مهندس برمجيات يدير شركته الخاصة في الولايات المتحدة المتخصصة في Dynamics 365 والذكاء الاصطناعي.</p></div>
+      <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq4">هل تقدّمون التدريب باللغة العربية؟<span aria-hidden="true">+</span></button><p class="ans" id="faq4" hidden>نعم — التدريب وأدلة المستخدم متوفرة بالعربية والإنجليزية.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div><h2 class="h-md">لست متأكداً من أين تبدأ؟</h2><p>احجز مكالمة استكشافية مجانية مدتها 45 دقيقة. سنطّلع على طريقة متابعتك للطلبات والمشاريع والتكاليف اليوم، ونقترح خطوة أولى عملية.</p></div>
+      <a class="btn btn-light" href="contact.html">احجز استشارة</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">مملكة البحرين</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="services.html#d365">Dynamics 365 ومنصة Power</a></li><li><a href="services.html#apps">التطبيقات المخصصة</a></li><li><a href="services.html#ai">الذكاء الاصطناعي</a></li><li><a href="services.html#by-industry">حسب القطاع</a></li></ul></div>
+      <div><h4>الشركة</h4><ul><li><a href="about.html">من نحن</a></li><li><a href="index.html#industries">القطاعات</a></li><li><a href="index.html#demo">جرّب العرض التفاعلي</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+      <div><h4>تواصل معنا</h4><ul><li>مملكة البحرين</li><li><a href="contact.html">احجز استشارة ‹</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">السجل التجاري <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> جميع الحقوق محفوظة.</span><span><a href="privacy.html">إشعار الخصوصية</a></span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

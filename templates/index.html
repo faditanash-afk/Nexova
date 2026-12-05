@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ar" href="ar/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ en.company }} — home"><img src="{{ asset.logo }}" alt="{{ en.legal }}" width="200" height="53"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#industries">Industries</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="ar/index.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Book a call</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" data-open="Open menu" data-close="Close menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#industries">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a class="lang-switch" href="ar/index.html" lang="ar" hreflang="ar">العربية</a>
+</nav>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero"><div class="wrap hero-layout"><div class="hero-copy">
+      <h1>Business systems for the office <span>and the field.</span></h1>
+      <p class="lead">Connect orders, work orders and invoices with Dynamics 365 and custom apps for trading, construction and service teams in Bahrain and the GCC.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="contact.html">Book a consultation</a><a class="link-more" href="#demo">Try an interactive demo <span class="flip">›</span></a></div>
+    </div><figure class="field-visual"><div class="field-photo" role="img" aria-label="Field service technicians beside an excavator and a service truck"></div><figcaption><span>REBUILD</span><a href="#demo">From field visit to service report <span class="flip">›</span></a></figcaption></figure></div></section>
+
+<!-- INDUSTRY SELECTOR -->
+<section class="sec sec-navy" id="industries" style="padding-top:88px">
+  <div class="wrap">
+    <span class="kicker">Choose your industry</span>
+    <h2 class="h-lg">See what {{ en.short }}<br>would build for you.</h2>
+    <div class="story-tabs" role="tablist" aria-label="Industries">
+      <button type="button" role="tab" id="it-1" aria-controls="ip-1" aria-selected="true">Trading</button>
+      <button type="button" role="tab" id="it-2" aria-controls="ip-2" aria-selected="false" tabindex="-1">Building</button>
+      <button type="button" role="tab" id="it-3" aria-controls="ip-3" aria-selected="false" tabindex="-1">Roads</button>
+      <button type="button" role="tab" id="it-4" aria-controls="ip-4" aria-selected="false" tabindex="-1">Ready-mix &amp; materials</button>
+      <button type="button" role="tab" id="it-5" aria-controls="ip-5" aria-selected="false" tabindex="-1">Equipment</button>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-1" aria-labelledby="it-1">
+      <div>
+        <span class="meta">Illustrative example · Trading &amp; distribution</span>
+        <h3>Stock, orders and margin — live.</h3>
+        <p>Sales, purchasing and every warehouse on one system. Managers see margin by customer and product each morning, and AI suggests what to reorder before it runs out.</p>
+        <ol class="flow"><li>Order received</li><li>Stock reserved</li><li>Delivered</li><li>Invoiced &amp; margin booked</li></ol>
+        <span class="pillar-tag">Dynamics 365 · Power BI · AI</span>
+      </div>
+      <div class="mini-rows"><div><span>Warehouses</span><span>3</span></div><div><span>Orders today</span><span>126</span></div><div><span>Items below reorder level</span><span>18</span></div><div><span>Gross margin this month</span><span>23.4%</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-2" aria-labelledby="it-2" hidden>
+      <div>
+        <span class="meta">Illustrative example · Building construction</span>
+        <h3>Every project on budget — and on record.</h3>
+        <p>Budgets, change orders, subcontractor invoices and daily site reports in one place. Completed work is measured on site, approved in Teams and turned into an invoice the same day.</p>
+        <ol class="flow"><li>Work measured on site</li><li>Supervisor approves</li><li>Valuation updated</li><li>Invoice ready</li></ol>
+        <a class="try" href="#demo" style="color:var(--blue-text)">Try it in the demo below <span class="flip">›</span></a>
+      </div>
+      <div class="mini-rows"><div><span>Project</span><span>Residential tower</span></div><div><span>Budget / actual to date</span><span>BHD 1.84M / 1.62M</span></div><div><span>Change orders pending</span><span>2 of 7</span></div><div><span>Site reports today</span><span>4</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-3" aria-labelledby="it-3" hidden>
+      <div>
+        <span class="meta">Illustrative example · Road &amp; infrastructure</span>
+        <h3>Crews, materials and machines on every kilometre.</h3>
+        <p>Track progress by section, materials delivered, plant on site and cost per kilometre — so an overrun shows up this week, not at the end of the job.</p>
+        <ol class="flow"><li>Daily progress logged</li><li>Materials matched</li><li>Cost per km updated</li><li>Overrun flagged early</li></ol>
+        <span class="pillar-tag">Custom app · Power BI · AI</span>
+      </div>
+      <div class="mini-rows"><div><span>Section</span><span>Km 12 – 18</span></div><div><span>Asphalt laid this week</span><span>3.2 km</span></div><div><span>Material delivered</span><span>1,850 t</span></div><div><span>Cost per km vs budget</span><span>+4%</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-4" aria-labelledby="it-4" hidden>
+      <div>
+        <span class="meta">Illustrative example · Ready-mix &amp; building materials</span>
+        <h3>From order to invoice — without the paper chase.</h3>
+        <p>Every pour is tracked from the order to the signed delivery ticket. Signed quantities flow straight to invoicing, so nothing delivered goes unbilled.</p>
+        <ol class="flow"><li>Order received</li><li>Truck dispatched</li><li>Delivery ticket signed</li><li>Quantity ready to invoice</li></ol>
+        <span class="pillar-tag">Custom app · Dynamics 365 · Power Automate</span>
+      </div>
+      <div class="mini-rows"><div><span>Order</span><span>60 m³ · C40</span></div><div><span>Trucks dispatched</span><span>6 of 8</span></div><div><span>Tickets signed</span><span>45 m³</span></div><div><span>Ready to invoice</span><span>BHD 1,575.000</span></div></div>
+    </div>
+
+    <div class="story-panel" role="tabpanel" id="ip-5" aria-labelledby="it-5" hidden>
+      <div>
+        <span class="meta">Illustrative example · Equipment, rental &amp; workshops</span>
+        <h3>One machine. Its whole story.</h3>
+        <p>Service request, workshop repair and customer handover on one work order. Parts, labour and downtime roll up into maintenance cost per machine and operating cost per hour.</p>
+        <ol class="flow"><li>Service request</li><li>Technician assigned</li><li>Work completed</li><li>Customer handover</li></ol>
+        <a class="try" href="#demo" style="color:var(--blue-text)">Try it in the demo below <span class="flip">›</span></a>
+      </div>
+      <div class="mini-rows"><div><span>Machine</span><span>Excavator · 8,420 h</span></div><div><span>Work order cost</span><span>BHD 2,860.000</span></div><div><span>Operating cost / hour</span><span>BHD 14.200</span></div><div><span>AI flag</span><span>22% above fleet average</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMOS -->
+<section class="sec sec-soft" id="demo">
+  <div class="wrap">
+    <span class="kicker">Try it yourself</span>
+    <h2 class="h-lg">See the value<br>in under a minute.</h2>
+    <p class="lead" style="max-width:640px;margin-top:16px">Two short demos of what your team would do every day. No sign-up — just type and click.</p>
+    <div class="demo-tabs" role="tablist" aria-label="Demos">
+      <button type="button" role="tab" id="dt-1" aria-controls="dp-1" aria-selected="true">Site work → approved invoice</button>
+      <button type="button" role="tab" id="dt-2" aria-controls="dp-2" aria-selected="false" tabindex="-1">Service request → customer handover</button>
+    </div>
+
+    <!-- Demo 1 -->
+    <div class="demo" role="tabpanel" id="dp-1" aria-labelledby="dt-1" data-demo="site" data-rate="4.5" data-contract="2400" data-prev="1150" data-txt-pending="Waiting for approval" data-txt-approved="Approved">
+      <div>
+        <span class="ctx">Contractor · Blockwork, level 3</span>
+        <h3 style="margin-top:8px">1. Enter the work completed this week</h3>
+        <div class="demo-facts">
+          <div><small>Contract quantity</small><b>2,400 m²</b></div>
+          <div><small>Already certified</small><b>1,150 m²</b></div>
+          <div><small>Unit rate</small><b>BHD 4.500</b></div>
+        </div>
+        <label for="site-qty">Completed this week (m²)</label>
+        <input id="site-qty" type="number" inputmode="decimal" min="1" max="1250" step="1" value="320" data-qty>
+        <p class="err" data-error hidden>Enter a quantity between 1 and 1,250 m² (what's left on the contract).</p>
+        <div class="progress" aria-hidden="true"><i data-bar style="width:60%"></i></div>
+        <div class="progress-label"><span>Contract complete</span><span data-pct>61.3%</span></div>
+        <h3 style="margin-top:22px">2. Approve it</h3>
+        <div class="demo-actions">
+          <button type="button" class="btn btn-grad" data-approve>Supervisor approves</button>
+          <button type="button" class="btn btn-ghost" data-reset>Start again</button>
+        </div>
+      </div>
+      <div>
+        <h3>3. The invoice updates itself</h3>
+        <div class="inv" tabindex="-1" aria-live="polite" style="margin-top:14px">
+          <div class="head"><b>Invoice INV-2048</b><span class="state" data-state>Waiting for approval</span></div>
+          <div class="row"><span>Blockwork (m²)</span><span data-line class="ltr">320 × BHD 4.500</span></div>
+          <div class="row muted-when-pending"><span>Amount</span><span data-amount class="ltr">BHD 1,440.000</span></div>
+          <div class="row muted-when-pending"><span>VAT 10%</span><span data-vat class="ltr">BHD 144.000</span></div>
+          <div class="row total muted-when-pending"><span>Total</span><span data-total class="ltr">BHD 1,584.000</span></div>
+        </div>
+        <p class="demo-note">In your system this invoice goes to the client automatically, and the project's budget-versus-actual updates in Power BI. Figures are illustrative.</p>
+      </div>
+    </div>
+
+    <!-- Demo 2 -->
+    <div class="demo" role="tabpanel" id="dp-2" aria-labelledby="dt-2" data-demo="service" data-rate="12" hidden>
+      <div>
+        <span class="ctx">Workshop · Rental · Facilities</span>
+        <ol class="svc-dots" style="margin-top:14px">
+          <li>Request</li><li>Assign</li><li>Complete</li><li>Handover</li>
+        </ol>
+        <div class="svc-step" tabindex="-1" data-next="Assign a technician">
+          <h4>Service request received</h4>
+          <p>A customer reports: <b>"500 kVA generator won't start."</b> The request is logged with the machine's serial number and full service history.</p>
+          <div class="mini-rows"><div><span>Request</span><span>SR-3312</span></div><div><span>Priority</span><span>High</span></div><div><span>Last service</span><span>4 months ago</span></div></div>
+        </div>
+        <div class="svc-step" tabindex="-1" data-next="Complete the work" hidden>
+          <h4>Technician assigned</h4>
+          <p>The nearest qualified technician gets the job on his phone, with directions and the parts list. The customer gets an SMS with the arrival time.</p>
+          <div class="mini-rows"><div><span>Technician</span><span>Field team 2</span></div><div><span>Arrival</span><span>Within 2 hours</span></div><div><span>Customer notified</span><span>Yes</span></div></div>
+        </div>
+        <div class="svc-step" tabindex="-1" data-next="Hand over to customer" hidden>
+          <h4>Work completed — enter the details</h4>
+          <p>Change the hours or parts and watch the bill update.</p>
+          <div class="svc-fields">
+            <div><label for="svc-h">Labour hours</label><input id="svc-h" type="number" inputmode="decimal" min="0" step="0.5" value="3" data-labour></div>
+            <div><label for="svc-p">Parts (BHD)</label><input id="svc-p" type="number" inputmode="decimal" min="0" step="0.5" value="85" data-parts></div>
+          </div>
+        </div>
+        <div class="svc-step" tabindex="-1" hidden>
+          <h4>Customer handover</h4>
+          <div class="signed"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Signed by the customer on the technician's phone</div>
+          <p>The handover report with photos is emailed to the customer, the invoice is issued, and the machine's history is updated.</p>
+        </div>
+        <div class="demo-actions">
+          <button type="button" class="btn btn-grad" data-next>Assign a technician</button>
+          <button type="button" class="btn btn-ghost" data-reset hidden>Start again</button>
+        </div>
+      </div>
+      <div>
+        <h3>Job cost — live</h3>
+        <div class="inv" aria-live="polite" style="margin-top:14px">
+          <div class="head"><b>Work order WO-5120</b></div>
+          <div class="row"><span>Labour (BHD 12.000 / h)</span><span data-l-amt class="ltr">BHD 36.000</span></div>
+          <div class="row"><span>Parts</span><span data-p-amt class="ltr">BHD 85.000</span></div>
+          <div class="row"><span>Subtotal</span><span data-sub class="ltr">BHD 121.000</span></div>
+          <div class="row"><span>VAT 10%</span><span data-vat class="ltr">BHD 12.100</span></div>
+          <div class="row total"><span>Total</span><span data-total class="ltr">BHD 133.100</span></div>
+        </div>
+        <p class="demo-note">Every job adds to the machine's maintenance cost and your team's productivity reports. Figures are illustrative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THREE SERVICES -->
+<section class="sec sec-dark" id="services">
+  <div class="wrap">
+    <span class="kicker reveal">What we do</span>
+    <h2 class="h-lg reveal d1">Three ways we move<br>your business forward.</h2>
+    <div class="pillars">
+      <article class="pillar p-d365 reveal">
+        <span class="num">01 · Dynamics 365 &amp; Power Platform</span>
+        <h3>Run the business on one platform.</h3>
+        <p>Sales, stock, projects, service and finance — with Power BI for reporting and Power Automate for approvals and alerts.</p>
+        <a href="services.html#d365">Learn more <span class="flip">›</span></a>
+      </article>
+      <article class="pillar p-apps reveal d1">
+        <span class="num">02 · Custom apps</span>
+        <h3>Apps that fit how your team works.</h3>
+        <p>Site reports, inspections, barcode stock and approvals — simple apps your people actually use, on site or in the warehouse.</p>
+        <a href="services.html#apps">Learn more <span class="flip">›</span></a>
+      </article>
+      <article class="pillar p-ai reveal d2">
+        <span class="num">03 · AI</span>
+        <h3>See problems before they cost you.</h3>
+        <p>Forecasts, early warnings on cost overruns and summaries of reports — practical AI on your own data.</p>
+        <a href="services.html#ai">Learn more <span class="flip">›</span></a>
+      </article>
+    </div>
+    <div class="tech-row" style="margin-top:40px"><span>Dynamics 365</span><span>Power BI</span><span>Power Automate</span><span>Power Apps</span><span>Microsoft 365</span><span>Azure</span><span>Copilot</span></div>
+  </div>
+</section>
+
+<!-- FOUNDERS -->
+<section class="sec sec-dark center" id="founders" style="padding-top:40px">
+  <div class="wrap">
+    <p style="font-size:18px;font-weight:600;color:var(--on-dark)">Behind every project</p>
+    <p class="bignum zoom">25+</p>
+    <p class="bignum-unit">years of operations experience</p>
+    <div class="founder-mini">
+      <div><b>Mechanical engineer</b><span>25+ years in construction equipment, workshops and field service, serving contractors, traders and industrial customers across the Gulf.</span></div>
+      <div><b>Software engineer</b><span>Master's degree in software engineering; runs his own Dynamics 365, custom apps and AI company in the United States.</span></div>
+    </div>
+    <p style="margin-top:26px"><a class="link-more" href="about.html">About {{ en.short }} <span class="flip">›</span></a></p>
+  </div>
+</section>
+
+<!-- CONSULTATION -->
+<section class="sec sec-white">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 class="h-md">Let's look at your business together.</h2>
+        <p>Book a free 45-minute consultation. We'll review how you handle orders, projects and costs today, and suggest one practical first step — in English or Arabic.</p>
+      </div>
+      <a class="btn btn-light" href="contact.html">Book a free consultation</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ en.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">Kingdom of Bahrain</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html#d365">Dynamics 365 &amp; Power Platform</a></li><li><a href="services.html#apps">Custom apps</a></li><li><a href="services.html#ai">AI</a></li><li><a href="services.html#by-industry">By industry</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="index.html#industries">Industries</a></li><li><a href="index.html#demo">Try the demo</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li>Kingdom of Bahrain</li><li><a href="contact.html">Book a consultation ›</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">Commercial registration (CR) <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> All rights reserved.</span><span><a href="privacy.html">Privacy notice</a></span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

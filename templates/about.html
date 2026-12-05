@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="about.html">
+<link rel="alternate" hreflang="ar" href="ar/about.html">
+<link rel="alternate" hreflang="x-default" href="about.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ en.company }} — home"><img src="{{ asset.logo }}" alt="{{ en.legal }}" width="200" height="53"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#industries">Industries</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="ar/about.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Book a call</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" data-open="Open menu" data-close="Close menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#industries">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a class="lang-switch" href="ar/about.html" lang="ar" hreflang="ar">العربية</a>
+</nav>
+
+<main id="main">
+<section class="page-hero">
+  <div class="wrap split">
+    <div>
+      <span class="kicker" style="color:var(--cyan)">About {{ en.short }}</span>
+      <h1 class="h-lg">Where operations experience meets software engineering.</h1>
+      <p class="lead">{{ en.company }} was founded in Bahrain to give trading, construction, industrial and service companies the kind of systems usually reserved for large enterprises — built by people who understand operations from the inside.</p>
+      <p class="lead" style="margin-top:16px">After more than 25 years running construction equipment workshops and field service teams, our founder saw the same problems in the contractors, traders and industrial companies he served: orders and approvals on paper, costs nobody could see until month-end, and software that didn't fit how the work really gets done. {{ en.short }} exists to fix that.</p>
+    </div>
+    <div class="identity-panel">
+      <img src="{{ asset.logo }}" alt="{{ en.legal }} logo in English and Arabic" width="720" height="190">
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-dark" style="padding:160px 0">
+  <div class="wrap">
+    <p class="words"><span>Our mission:</span> <span>replace scattered spreadsheets</span> <span>and paperwork</span> <span>with systems teams</span> <span class="accent">actually enjoy using.</span></p>
+  </div>
+</section>
+
+<section class="sec sec-navy">
+  <div class="wrap">
+    <span class="kicker reveal">Our vision</span>
+    <h2 class="h-md reveal d1" style="max-width:900px">The most trusted business-applications partner for small and mid-sized companies across the GCC.</h2>
+  </div>
+</section>
+
+<section class="sec sec-white">
+  <div class="wrap">
+    <span class="kicker reveal">Why {{ en.short }}</span>
+    <h2 class="h-md reveal d1">What working with us feels like.</h2>
+    <div class="grid g-4" style="margin-top:44px">
+      <div class="step reveal" style="border-color:#1241C4"><h3>Operations first</h3><p>We start from how work gets done on the floor, then fit the software to it.</p></div>
+      <div class="step reveal d1" style="border-color:#0878B9"><h3>Fixed scope, clear cost</h3><p>No open-ended hourly surprises — you approve scope and price up front.</p></div>
+      <div class="step reveal d2" style="border-color:#008FEC"><h3>Local and bilingual</h3><p>Based in Bahrain, working in English and Arabic, on Gulf business hours.</p></div>
+      <div class="step reveal d3" style="border-color:#00EEF6"><h3>Here after go-live</h3><p>Support plans keep your systems improving long after launch day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-soft">
+  <div class="wrap">
+    <span class="kicker reveal">Leadership</span>
+    <h2 class="h-md reveal d1" style="margin-bottom:40px">Engineering depth. Software expertise.</h2>
+    <div class="founders">
+      <article class="founder reveal">
+        <div class="ico-box ib-violet"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <span class="role">Founder · Equipment &amp; Operations</span>
+        <h3>Mechanical engineer, 25+ years in construction equipment</h3>
+        <p>A career spent with construction equipment, engines and generators — leading overhaul workshops and field service teams, managing service agreements and running service operations across the Gulf. He designs every {{ en.short }} solution around how the work is really done.</p>
+        <ul><li>Workshop &amp; overhaul operations</li><li>Field service and service contracts</li><li>Maintenance and operating cost control</li></ul>
+      </article>
+      <article class="founder reveal d1">
+        <div class="ico-box ib-blue"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+        <span class="role">Co-founder · Software &amp; Technology</span>
+        <h3>Master's in software engineering, US software company owner</h3>
+        <p>Holds a master's degree in software engineering and runs his own company in the United States, <a href="https://www.arkdynamicssolution.com/" rel="noopener">Ark Dynamics Solutions</a>, delivering Dynamics 365, custom apps and AI. He leads {{ en.short }}'s architecture, development and AI work.</p>
+        <ul><li>Dynamics 365 &amp; Power Platform</li><li>Custom application development</li><li>AI and solution architecture</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div><h2 class="h-md">Let's build something that lasts.</h2><p>Tell us where your business is today and where you want it to go.</p></div>
+      <a class="btn btn-light" href="contact.html">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ en.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">Kingdom of Bahrain</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html#d365">Dynamics 365 &amp; Power Platform</a></li><li><a href="services.html#apps">Custom apps</a></li><li><a href="services.html#ai">AI</a></li><li><a href="services.html#by-industry">By industry</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="index.html#industries">Industries</a></li><li><a href="index.html#demo">Try the demo</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li>Kingdom of Bahrain</li><li><a href="contact.html">Book a consultation ›</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">Commercial registration (CR) <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> All rights reserved.</span><span><a href="privacy.html">Privacy notice</a></span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

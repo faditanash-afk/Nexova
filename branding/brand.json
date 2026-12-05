@@ -1,0 +1,82 @@
+{
+  "publicBaseUrl": "https://cloudcore.bh/",
+  "themeColor": "#021424",
+  "assets": {
+    "mark": "mark.webp",
+    "logo": "logo.webp",
+    "favicon": "favicon.png",
+    "touchIcon": "apple-touch-icon.png",
+    "socialImage": "logo.webp",
+    "logoDark": "logo-dark.webp"
+  },
+  "languages": {
+    "en": {
+      "short": "CloudCore",
+      "descriptor": "Digital Solutions",
+      "suffix": "W.L.L.",
+      "locale": "en_US"
+    },
+    "ar": {
+      "short": "كلاود كور",
+      "descriptor": "للحلول الرقمية",
+      "suffix": "ذ.م.م",
+      "locale": "ar_BH"
+    }
+  },
+  "pages": {
+    "en": {
+      "about": {
+        "title": "About — $company",
+        "description": "$short pairs 25+ years of construction equipment and operations experience with software engineering to build Dynamics 365, custom apps and AI for Gulf businesses."
+      },
+      "contact": {
+        "title": "Contact — $company",
+        "description": "Book a free consultation with $company in Bahrain."
+      },
+      "index": {
+        "title": "$company — Dynamics 365, Custom Apps & AI in Bahrain",
+        "description": "$legal delivers Dynamics 365, Power Platform, custom apps and AI for trading, construction, industrial and service companies in Bahrain and the GCC.",
+        "socialTitle": "$company — Dynamics 365, Custom Apps & AI",
+        "socialDescription": "Dynamics 365, Power Platform, custom apps and AI for trading, construction, industrial and service companies across the GCC."
+      },
+      "privacy": {
+        "title": "Privacy notice — $company",
+        "description": "How $legal handles personal information."
+      },
+      "services": {
+        "title": "Services — $company",
+        "description": "Dynamics 365 & Power Platform (Power BI, Power Automate), custom apps and AI for trading, construction, industrial and service companies in Bahrain and the GCC."
+      }
+    },
+    "ar": {
+      "about": {
+        "title": "من نحن — $company",
+        "description": "$short تجمع خبرة تزيد على 25 عاماً في المعدات الإنشائية والعمليات مع هندسة البرمجيات لبناء حلول أعمال لشركات الخليج."
+      },
+      "contact": {
+        "title": "تواصل معنا — $company",
+        "description": "احجز استشارة مجانية مع $company في البحرين."
+      },
+      "index": {
+        "title": "$company — Dynamics 365 والتطبيقات المخصصة والذكاء الاصطناعي في البحرين",
+        "description": "$legal تقدم حلول Dynamics 365 ومنصة Power والتطبيقات المخصصة والذكاء الاصطناعي لشركات التجارة والمقاولات والصناعة والخدمات في البحرين ودول الخليج.",
+        "socialTitle": "$company — Dynamics 365 والتطبيقات المخصصة والذكاء الاصطناعي",
+        "socialDescription": "حلول Dynamics 365 ومنصة Power والتطبيقات المخصصة والذكاء الاصطناعي لشركات التجارة والمقاولات والصناعة والخدمات في الخليج."
+      },
+      "privacy": {
+        "title": "إشعار الخصوصية — $company",
+        "description": "كيف تتعامل $legal مع البيانات الشخصية."
+      },
+      "services": {
+        "title": "الخدمات — $company",
+        "description": "Dynamics 365 ومنصة Power (Power BI وPower Automate) والتطبيقات المخصصة والذكاء الاصطناعي لشركات التجارة والمقاولات والصناعة والخدمات."
+      }
+    }
+  },
+  "contact": {
+    "email": "faditanash@gmail.com",
+    "cr": "203337-1",
+    "addressEn": "Office 33, Building 114, Road 383, Block 316, Manama, Kingdom of Bahrain",
+    "addressAr": "مكتب 33، مبنى 114، طريق 383، مجمع 316، المنامة، مملكة البحرين"
+  }
+}

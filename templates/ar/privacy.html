@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="../privacy.html">
+<link rel="alternate" hreflang="ar" href="privacy.html">
+<link rel="alternate" hreflang="x-default" href="../privacy.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="../css/styles.css?v=rtl-scroll-2">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ ar.company }} — الصفحة الرئيسية"><img src="{{ asset.logo }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+    <nav aria-label="القائمة الرئيسية">
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html">الخدمات</a></li>
+        <li><a href="index.html#industries">القطاعات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="../privacy.html" lang="en" hreflang="en">English</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">احجز مكالمة</a>
+      <button class="menu-btn" type="button" aria-label="فتح القائمة" data-open="فتح القائمة" data-close="إغلاق القائمة" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="قائمة الجوال" hidden>
+  <a href="index.html">الرئيسية</a>
+  <a href="services.html">الخدمات</a>
+  <a href="index.html#industries">القطاعات</a>
+  <a href="about.html">من نحن</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a class="lang-switch" href="../privacy.html" lang="en" hreflang="en">English</a>
+</nav>
+
+<main id="main">
+<section class="page-hero" style="padding:90px 0 70px">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--cyan)">إشعار الخصوصية</span>
+    <h1 class="h-md">كيف نتعامل مع بياناتك.</h1>
+  </div>
+</section>
+<section class="sec sec-white" style="padding-top:64px">
+  <div class="wrap legal">
+    <p>يوضح هذا الإشعار كيف تتعامل {{ ar.legal }} («{{ ar.short }}» أو «نحن») مع البيانات الشخصية التي تُجمع عبر هذا الموقع، وفقاً لقانون حماية البيانات الشخصية في مملكة البحرين (القانون رقم 30 لسنة 2018).</p>
+    <nav class="privacy-nav" aria-label="أقسام إشعار الخصوصية"><a href="#collection">ما الذي نجمعه</a><a href="#use">لماذا نستخدمها</a><a href="#sharing">مع من نشاركها</a><a href="#retention">مدة الاحتفاظ بها</a><a href="#rights">حقوقك</a><a href="#cookies">ملفات تعريف الارتباط</a></nav><h2 id="collection">ما الذي نجمعه</h2>
+    <p>فقط ما ترسله إلينا عبر نموذج التواصل أو البريد الإلكتروني: اسمك، وشركتك، وبريدك الإلكتروني، ورقم هاتفك، وحجم الشركة، والخدمات التي تهمك، ورسالتك.</p>
+    <h2 id="use">لماذا نستخدمها</h2>
+    <p>للرد على طلبك، وترتيب الاستشارة، وتقديم خدماتنا إذا أصبحت عميلاً لدينا. لا نبيع بياناتك ولا نستخدمها لأغراض تسويقية غير ذات صلة.</p>
+    <h2 id="sharing">مع من نشاركها</h2>
+    <p>فقط مع مزوّدي الخدمات الذين يساعدوننا في تشغيل هذا الموقع وبريدنا الإلكتروني (مثل مزوّد النماذج ومزوّد البريد)، وبالقدر اللازم للرد عليك فقط.</p>
+    <h2 id="retention">مدة الاحتفاظ بها</h2>
+    <p>تُحذف الاستفسارات التي لا تتحول إلى مشروع خلال 12 شهراً. وتُحفظ سجلات العملاء للمدة التي تقتضيها عقودنا والقانون البحريني.</p>
+    <h2 id="rights">حقوقك</h2>
+    <p>يمكنك في أي وقت طلب الاطلاع على بياناتك لدينا أو تصحيحها أو حذفها بالتواصل معنا عبر نموذج التواصل في <a href="contact.html">صفحة تواصل معنا</a>.</p>
+    <h2 id="cookies">ملفات تعريف الارتباط</h2>
+    <p>لا يستخدم هذا الموقع ملفات تعريف ارتباط إعلانية أو للتتبع.</p>
+    <p class="note" style="color:var(--muted-2)">آخر تحديث: نوفمبر 2026</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ ar.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">مملكة البحرين</p>
+      </div>
+      <div><h4>الخدمات</h4><ul><li><a href="services.html#d365">Dynamics 365 ومنصة Power</a></li><li><a href="services.html#apps">التطبيقات المخصصة</a></li><li><a href="services.html#ai">الذكاء الاصطناعي</a></li><li><a href="services.html#by-industry">حسب القطاع</a></li></ul></div>
+      <div><h4>الشركة</h4><ul><li><a href="about.html">من نحن</a></li><li><a href="index.html#industries">القطاعات</a></li><li><a href="index.html#demo">جرّب العرض التفاعلي</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+      <div><h4>تواصل معنا</h4><ul><li>مملكة البحرين</li><li><a href="contact.html">احجز استشارة ‹</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">السجل التجاري <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> جميع الحقوق محفوظة.</span><span><a href="privacy.html">إشعار الخصوصية</a></span></div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

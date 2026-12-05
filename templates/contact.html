@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta name="theme-color" content="{{ themeColor }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ brand.company }}">
+<meta property="og:locale" content="{{ brand.locale }}">
+<meta property="og:title" content="{{ page.socialTitle }}">
+<meta property="og:description" content="{{ page.socialDescription }}">
+<meta property="og:image" content="{{ socialImageUrl }}">
+<link rel="alternate" hreflang="en" href="contact.html">
+<link rel="alternate" hreflang="ar" href="ar/contact.html">
+<link rel="alternate" hreflang="x-default" href="contact.html">
+<link rel="icon" href="{{ asset.favicon }}">
+<link rel="apple-touch-icon" href="{{ asset.touchIcon }}">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{{ en.company }} — home"><img src="{{ asset.logo }}" alt="{{ en.legal }}" width="200" height="53"></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="index.html#industries">Industries</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang-switch" href="ar/contact.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Book a call</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" data-open="Open menu" data-close="Close menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#industries">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a class="lang-switch" href="ar/contact.html" lang="ar" hreflang="ar">العربية</a>
+</nav>
+
+<main id="main">
+<section class="sec sec-soft" style="padding-top:96px">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">Contact</span>
+      <h1 class="h-lg">Let's talk about your next system.</h1>
+      <p class="lead" style="margin-top:20px">Tell us a little about your business and we'll come back within one working day to arrange a free 45-minute discovery call.</p>
+      <div class="info-list">
+        <div class="contact-details"><small>Email</small><a dir="ltr" href="mailto:{{ contact.email }}">{{ contact.email }}</a><small>Commercial registration (CR)</small><bdi dir="ltr">{{ contact.cr }}</bdi></div>
+        <div class="info"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Office</small><b>{{ contact.addressEn }}</b></div></div>
+        <div class="info"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1241C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><small>Working days</small><b>Sunday – Thursday</b></div></div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <form id="contact-form" data-endpoint="" data-email="{{ contact.email }}" data-msg-none="Please email or call us using the details on this page." data-msg-mailto="Your email app is opening with your request filled in — just press Send." data-msg-sending="Sending…" data-msg-error="Sorry, something went wrong. Please email or call us instead." novalidate>
+        <h2>Book a consultation</h2>
+        <div class="fields">
+          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+973"></div>
+          <fieldset class="field full">
+            <legend>What are you interested in?</legend>
+            <div class="topic-chips">
+              <label><input type="checkbox" name="topics" value="Dynamics 365" checked><span>Dynamics 365</span></label>
+              <label><input type="checkbox" name="topics" value="Power BI"><span>Power BI dashboards</span></label>
+              <label><input type="checkbox" name="topics" value="Power Automate"><span>Power Automate</span></label>
+              <label><input type="checkbox" name="topics" value="Custom apps"><span>Custom apps</span></label>
+              <label><input type="checkbox" name="topics" value="AI"><span>AI</span></label>
+              <label><input type="checkbox" name="topics" value="Inventory and trading"><span>Inventory &amp; trading</span></label>
+              <label><input type="checkbox" name="topics" value="Projects and job costing"><span>Projects &amp; job costing</span></label>
+              <label><input type="checkbox" name="topics" value="Equipment and workshops"><span>Equipment &amp; workshops</span></label>
+              <label><input type="checkbox" name="topics" value="Support"><span>Support plan</span></label>
+            </div>
+          </fieldset>
+          <div class="field full"><label for="f-size">Company size</label><select id="f-size" name="size"><option>1–20 employees</option><option>21–100 employees</option><option>101–500 employees</option><option>500+ employees</option></select></div>
+          <div class="field full"><label for="f-msg">Tell us about your project</label><textarea id="f-msg" name="message" rows="4" placeholder="What are you using today, and what would you like to improve?"></textarea></div>
+        </div>
+        <button class="btn btn-grad" type="submit" style="width:100%;margin-top:24px;min-height:54px">Open email draft</button>
+        <p class="form-note" id="form-status" role="status" aria-live="polite">This opens a draft in your email app. Send it there to deliver your request. <a href="privacy.html">Privacy notice</a>.</p>
+      </form>
+      <div class="form-done" id="form-done" tabindex="-1" hidden>
+        <div class="done-ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0B7A55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2>Thank you — request received.</h2>
+        <p style="color:var(--muted);margin-top:10px">A {{ en.short }} consultant will contact you within one working day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="{{ asset.logoDark }}" alt="{{ en.legal }}" width="200" height="53"></a>
+        <p style="margin-top:16px"><span lang="en" dir="ltr">{{ en.legal }}</span><br><span lang="ar" dir="rtl">{{ ar.legal }}</span></p>
+        <p style="margin-top:10px;font-size:14px">Kingdom of Bahrain</p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="services.html#d365">Dynamics 365 &amp; Power Platform</a></li><li><a href="services.html#apps">Custom apps</a></li><li><a href="services.html#ai">AI</a></li><li><a href="services.html#by-industry">By industry</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="index.html#industries">Industries</a></li><li><a href="index.html#demo">Try the demo</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li>Kingdom of Bahrain</li><li><a href="contact.html">Book a consultation ›</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span class="registration">Commercial registration (CR) <bdi dir="ltr">{{ contact.cr }}</bdi></span><span>© <span data-year>2026</span> <span lang="en" dir="ltr">{{ en.legal }}</span> All rights reserved.</span><span><a href="privacy.html">Privacy notice</a></span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
