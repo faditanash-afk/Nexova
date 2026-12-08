@@ -1,5 +1,7 @@
 # Bilingual company website
 
+The public CloudCore website is served from `docs/`. Its English and Arabic pages link to the ReportCore video, poster and captions in `docs/media/`. A push to `main` triggers GitHub Pages deployment. The generator described below produces the earlier multi-page version.
+
 Open `site/index.html` for the English preview or `site/ar/index.html` for Arabic after extracting the downloadable website package. The source in GitHub can generate the same preview with Python 3.9 or later. No third-party Python packages are required.
 
 ## Change the company name and logo
@@ -30,8 +32,8 @@ On Windows, use `py -3` in place of `python3`. The build replaces the generated 
 
 ## GitHub Pages
 
-The proposed workflow runs checks on pull requests and pushes to `main`. Publishing is a separate action. After release approval, manually run **Website** from **Actions** on the **main** branch. The workflow rebuilds for the Pages address supplied by GitHub and uploads only `site/`. The downloadable ZIP and its enclosing folder can have any name.
+The Website workflow checks the project and publishes `docs/` when `main` is updated. It also supports manual deployment from `main`. The downloadable ZIP and its enclosing folder can have any name.
 
 The public base URL in the JSON controls absolute social-image links for standalone builds. When previewing a different address, an override is available with `python3 build.py --base-url https://example.com/project/`. Visitor navigation, scripts, styles and logo references use relative paths, including on Arabic pages.
 
-The contact form opens the visitor’s mail app with a draft. The visitor must send it there. The public inbox, CR and addresses are configurable under `contact` in `branding/brand.json`. Inter and Noto Sans Arabic are bundled with their licenses. The field-service photograph is from the supplied company brochure.
+The older generated contact form opens the visitor’s mail app with a draft. The visitor must send it there. The public inbox, CR and addresses are configurable under `contact` in `branding/brand.json`. Inter and Noto Sans Arabic are bundled with their licenses. The field-service photograph is from the supplied company brochure.
