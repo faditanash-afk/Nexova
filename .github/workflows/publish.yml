@@ -24,7 +24,7 @@ jobs:
         run: python build.py
 
   publish:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: verify
     runs-on: ubuntu-latest
     permissions:
@@ -39,19 +39,16 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Read Pages URL
-        id: pages
-        uses: actions/configure-pages@v5
-      - name: Build for the configured Pages address
-        env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python build.py --base-url "$SITE_URL"
+      - uses: actions/configure-pages@v5
+      - name: Check the production entry point and media
+        run: |
+          test -s docs/index.html
+          test -s docs/media/ReportCore-WO-1048.mp4
+          test -s docs/media/ReportCore-WO-1048.en.vtt
+          test -s docs/media/ReportCore-WO-1048.jpg
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: docs
       - name: Publish to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v4
